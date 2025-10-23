@@ -1,0 +1,118 @@
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background: #0c6188;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  form {
+    width: 100%;
+    max-width: 600px;
+    background: #afc63c;
+    padding: 24px;
+    border: 1px solid #14adb3;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+  h1 {
+    font-size: 1.4rem;
+    margin-bottom: 16px;
+    color: #2585b5;
+  }
+  .g {
+    margin-bottom: 16px;
+  }
+  label {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 6px;
+    display: block;
+  }
+  input,
+  select {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #d4d6d1;
+    border-radius: 4px;
+    box-sizing: border-box;
+    background-color: #f9f9f9;
+  }
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+  .acciones {
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-start;
+  }
+  button {
+    padding: 12px 16px;
+    border: none;
+    background: #4CAF50;
+    color: #fff;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  button:hover {
+    background-color: #45a049;
+  }
+  button + button {
+    margin-left: 12px;
+    background: #f44336;
+  }
+  button + button:hover {
+    background-color: #e59c35;
+  }
+
+/* 📱 Celulares (pantallas hasta 600px) */
+@media (max-width: 600px) {
+  body {
+    background: #e8f5e9; /* Verde claro */
+  }
+
+  form {
+    background: #c8e6c9; /* Verde más intenso */
+    border-color: #81c784;
+  }
+
+  h1 {
+    color: #1b5e20;
+  }
+
+  input,
+  select {
+    font-size: 0.95rem;
+    padding: 8px;
+  }
+
+  button {
+    width: 100%;
+    margin: 6px 0;
+  }
+
+  button + button {
+    margin-left: 0;
+  }
+}
+
+/* 💻 PCs (pantallas mayores a 1024px) */
+@media (min-width: 1024px) {
+  body {
+    background: #e3f2fd; /* Azul claro */
+  }
+
+  form {
+    background: #bbdefb;
+    border-color: #64b5f6;
+  }
+
+  h1 {
+    color: #0d47a1;
+  }
+}
